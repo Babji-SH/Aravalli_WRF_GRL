@@ -1,5 +1,5 @@
-Experiment,Description
-Default,Original terrain
-Lowered,Reduced elevation
-New Definition,Urbanization + mining
-Mixed Forest,Vegetation experiment
+Experiment,Terrain,Land use and land-surface,Description
+Default,Original model terrain,Original MODIS-derived land use,Reference simulation
+Lowered Orography,Aravalli elevation reduced uniformly by 100 m,Unchanged,Terrain-only sensitivity
+New Aravalli Definition,Terrain outside revised delineation (local relief >= 100 m in designated districts) set to base level,Land use within modified extent converted to built-up; GREENFRAC and LAI modified,Combined terrain and land-surface modification
+Mixed Forest,Original model terrain,Land use and land-surface characteristics across the Aravalli region changed to mixed forest,Vegetation-only sensitivity
