@@ -4,7 +4,6 @@ This repository is the reproducibility package for the manuscript:
 
 **Rainfall Sensitivity to Aravalli Orographic and Land-Surface Modification**
 Babji S. H., Amey Pathak, Ranjan Kumar, Raghu Murtugudde
-Submitted to *Geophysical Research Letters* (AGU).
 
 - Archive DOI: [Zenodo DOI after release v1.0]
 
@@ -101,4 +100,4 @@ Code: MIT (see `LICENSE`). Processed data: CC BY 4.0.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the Zenodo DOI and the GRL paper.
+See `CITATION.cff`. Please cite the Zenodo DOI and the associated manuscript.
