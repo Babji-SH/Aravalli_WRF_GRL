@@ -48,9 +48,10 @@ Aravalli_WRF_GRL/
 │   └── 37_experiments_evaluation.csv
 ├── Analysis_Scripts/
 │   ├── rainfall_analysis.py
-│   ├── surface_flux_analysis.py
-│   ├── circulation_analysis.py
-│   ├── cape_mcin_analysis.py
+│   ├── rainfall_pdf.py
+│   ├── Bowen_ratio.py
+│   ├── cape_analysis.py
+│   ├── cin_analysis.py
 │   └── gravity_wave_analysis.py
 └── Processed_Data/
     ├── Figure2_Rainfall/
@@ -78,10 +79,10 @@ Run each script from the repository root; it reads the listed processed data.
 | Figure | Content | Script | Input data |
 |---|---|---|---|
 | Fig. 1 | Domains, topography, experiments, conceptual framework | (schematic) | none |
-| Fig. 2 | Mean JJAS rainfall, differences, daily rainfall PDFs | `Analysis_Scripts/rainfall_analysis.py` | `Processed_Data/Figure2_Rainfall/` |
-| Fig. 3 | Bowen ratio, evapotranspiration, soil moisture differences | `Analysis_Scripts/surface_flux_analysis.py` | `Processed_Data/Figure3_Surface_Processes/` |
-| Fig. 4 | 850-hPa circulation, 700-hPa vertical motion, moisture-flux convergence, rainfall | `Analysis_Scripts/circulation_analysis.py` | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
-| Fig. 5 | MCAPE and MCIN differences | `Analysis_Scripts/cape_mcin_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
+| Fig. 2 | Mean JJAS rainfall, differences, daily rainfall PDFs | `Analysis_Scripts/rainfall_analysis.py`, `Analysis_Scripts/rainfall_pdf.py` | `Processed_Data/Figure2_Rainfall/` |
+| Fig. 3 | Bowen ratio, evapotranspiration, soil moisture differences | `Analysis_Scripts/Bowen_ratio.py` (Bowen ratio) | `Processed_Data/Figure3_Surface_Processes/` |
+| Fig. 4 | 850-hPa circulation, 700-hPa vertical motion, moisture-flux convergence, rainfall | (script to be added) | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
+| Fig. 5 | MCAPE and MCIN differences | `Analysis_Scripts/cape_analysis.py`, `Analysis_Scripts/cin_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
 | Supp. Figs. | Physics evaluation (S1), Bowen ratio for all experiments (S2), year-wise and leave-one-year-out rainfall (S3, S4), percentage differences with significance (S5), gravity-wave diagnostics (S6, S7) | as applicable, incl. `Analysis_Scripts/gravity_wave_analysis.py` | `Processed_Data/Supplementary_Figures/` |
 
 (Update this table if script-to-figure assignments differ.)
