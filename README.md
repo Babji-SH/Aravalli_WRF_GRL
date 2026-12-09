@@ -5,21 +5,21 @@ Reproducibility package for:
 **Numerical Weather Prediction-Based Modeling of Coupled Vegetation–Topography Effects on Precipitation over the Aravalli Range**
 Submitted to *Geophysical Research Letters* (AGU).
 
-- Authors: [Author list, affiliations]
+- Authors: Babji S. H., Amey Pathak, Ranjan Kumar, Raghu Murtugudde
 - Archive DOI: [Zenodo DOI after release v1.0]
 
 ## Summary of the modelling setup
 
 | Item | Setting |
 |---|---|
-| Model | WRF v4.7.1 |
+| Model | WRF-ARW v4.7.1, two-way nested (d01 27 km, 136 × 159; d02 9 km, 223 × 226), Mercator, centred 26.5°N 74.58°E, 35 vertical levels |
 | Simulation period | JJAS, 2014–2024 |
-| Resolution | 27 km / 9 km (nested) |
-| Boundary data | NCEP FNL |
-| Observations | IMD gridded rainfall |
-| Land use | MODIS |
-| Physics (selected) | Microphysics: Morrison; Cumulus: Grell-Freitas (GF); PBL: YSU |
-| Experiments | Default, Lowered Terrain, New Definition, Mixed Forest |
+| Boundary data | NCEP FNL (1°, 6-hourly) |
+| Observations | IMD gridded rainfall (0.25°) |
+| Land use | MODIS MCD12C1 |
+| Selected physics | Microphysics: Ferrier; Cumulus: Grell-Freitas; PBL: YSU (Noah LSM, RRTMG radiation) |
+| Physics sensitivity | 37 combinations of microphysics, cumulus and PBL schemes evaluated against IMD |
+| Experiments | Default, Lowered Orography (−100 m), New Aravalli Definition, Mixed Forest |
 
 ## Repository layout
 
@@ -61,13 +61,14 @@ Python 3 with: `xarray`, `numpy`, `matplotlib`, `cartopy`, `wrf-python`, `geopan
 
 Run each script from the repository root; it reads the listed processed data.
 
-| Figure | Script | Input data |
-|---|---|---|
-| Fig. 2 (rainfall) | `Analysis_Scripts/rainfall_analysis.py` | `Processed_Data/Figure2_Rainfall/` |
-| Fig. 3 (surface processes: Bowen ratio, soil moisture, ET) | `Analysis_Scripts/surface_flux_analysis.py` | `Processed_Data/Figure3_Surface_Processes/` |
-| Fig. 4 (atmospheric diagnostics: wind, moisture flux, streamlines) | `Analysis_Scripts/circulation_analysis.py` | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
-| Fig. 5 (convective diagnostics: CAPE, MCIN, gravity waves) | `Analysis_Scripts/cape_mcin_analysis.py`, `Analysis_Scripts/gravity_wave_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
-| Supplementary figures | as applicable | `Processed_Data/Supplementary_Figures/` |
+| Figure | Content | Script | Input data |
+|---|---|---|---|
+| Fig. 1 | Domains, topography, experiments, conceptual framework | (schematic) | — |
+| Fig. 2 | Mean JJAS rainfall, differences, daily rainfall PDFs | `Analysis_Scripts/rainfall_analysis.py` | `Processed_Data/Figure2_Rainfall/` |
+| Fig. 3 | Bowen ratio, evapotranspiration, soil moisture differences | `Analysis_Scripts/surface_flux_analysis.py` | `Processed_Data/Figure3_Surface_Processes/` |
+| Fig. 4 | 850-hPa circulation, 700-hPa vertical motion, moisture-flux convergence, rainfall | `Analysis_Scripts/circulation_analysis.py` | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
+| Fig. 5 | MCAPE and MCIN differences | `Analysis_Scripts/cape_mcin_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
+| Supp. Figs. | Physics evaluation, all-experiment Bowen ratio, year-wise and leave-one-year-out rainfall, significance, gravity-wave diagnostics (S6–S7) | as applicable, incl. `Analysis_Scripts/gravity_wave_analysis.py` | `Processed_Data/Supplementary_Figures/` |
 
 (Update this table if script-to-figure assignments differ.)
 
@@ -76,7 +77,7 @@ Run each script from the repository root; it reads the listed processed data.
 - Raw WRF output (`wrfout*`, several TB): available from the corresponding author on request; the configuration files here allow re-running.
 - NCEP FNL: NCEP/NCAR, Research Data Archive.
 - IMD gridded rainfall: India Meteorological Department.
-- MODIS land cover: NASA LP DAAC.
+- MODIS land cover (MCD12C1 V061): NASA LP DAAC.
 - WRF source code: WRF v4.7.1 (https://github.com/wrf-model/WRF).
 
 ## Licence
