@@ -19,5 +19,4 @@ authors:
     affiliation: "University of Maryland, College Park, USA; Indian Institute of Technology Kanpur, India"
 license: MIT
 repository-code: "https://github.com/Babji-SH/Aravalli_WRF_GRL"
-# After Zenodo archiving, add:
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.25021778
