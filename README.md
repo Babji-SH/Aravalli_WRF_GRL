@@ -21,48 +21,67 @@ Submitted to *Geophysical Research Letters* (AGU).
 | Physics (selected) | Microphysics: Morrison; Cumulus: Grell-Freitas (GF); PBL: YSU |
 | Experiments | Default, Lowered Terrain, New Definition, Mixed Forest |
 
-Experiment definitions: `WRF_Configuration/experiment_settings.csv`.
-A 37-run physics sensitivity evaluation is in `Physics_Sensitivity/37_experiments_evaluation.csv`.
-
 ## Repository layout
 
-| Folder | Contents |
-|---|---|
-| `WRF_Configuration/` | `namelist.input`, `namelist.wps`, experiment settings, domain information |
-| `Physics_Sensitivity/` | Evaluation table of the 37 physics experiments and ranking statistics |
-| `Analysis_Scripts/` | Python scripts, one sub-folder per figure |
-| `Processed_Data/` | Processed NetCDF files used to make the figures (not raw `wrfout`) |
-| `Figures/` | Final figures (main and supplementary) |
+```
+Aravalli_WRF_GRL/
+├── README.md
+├── WRF_Configuration/
+│   ├── namelist.input
+│   ├── namelist.wps
+│   └── experiment_settings.csv
+├── Physics_Sensitivity/
+│   └── 37_experiments_evaluation.csv
+├── Analysis_Scripts/
+│   ├── rainfall_analysis.py
+│   ├── surface_flux_analysis.py
+│   ├── circulation_analysis.py
+│   ├── cape_mcin_analysis.py
+│   └── gravity_wave_analysis.py
+└── Processed_Data/
+    ├── Figure2_Rainfall/
+    ├── Figure3_Surface_Processes/
+    ├── Figure4_Atmospheric_Diagnostics/
+    ├── Figure5_Convective_Diagnostics/
+    └── Supplementary_Figures/
+```
+
+`LICENSE` and `CITATION.cff` are also in the repository root.
+
+- `WRF_Configuration/`: WRF/WPS namelists and the definition of the four experiments (`experiment_settings.csv`).
+- `Physics_Sensitivity/`: evaluation statistics (Bias, RMSE, MAE, R) of the 37 physics experiments.
+- `Analysis_Scripts/`: Python scripts that produce the figures from the processed data.
+- `Processed_Data/`: processed NetCDF files used for each figure (raw `wrfout` files are not included).
 
 ## Software
 
-Python 3 with: `xarray`, `numpy`, `matplotlib`, `cartopy`, `wrf-python`, `geopandas`, `scipy`
-(add `netCDF4` if needed). Record exact versions in `requirements.txt`.
+Python 3 with: `xarray`, `numpy`, `matplotlib`, `cartopy`, `wrf-python`, `geopandas`, `scipy`.
 
 ## How to reproduce each figure
 
-Run scripts from the repository root. Edit this table to match the actual script names.
+Run each script from the repository root; it reads the listed processed data.
 
-| Figure | Script(s) | Input (Processed_Data/) | Output |
-|---|---|---|---|
-| Fig. 1 | `Analysis_Scripts/Figure1/...` | ... | `Figures/Figure1.png` |
-| Fig. 2 | `Analysis_Scripts/Figure2/rainfall_pdf.py` | `Rainfall/` | `Figures/Figure2.png` |
-| Fig. 3 | `Analysis_Scripts/Figure3/...` | `Bowen_Ratio/`, `Soil_Moisture/`, `ET/` | `Figures/Figure3.png` |
-| Fig. 4 | `Analysis_Scripts/Figure4/...` | `CAPE/`, `MCIN/`, `Wind/` | `Figures/Figure4.png` |
-| Fig. 5 | `Analysis_Scripts/Figure5/...` | `Gravity_Waves/`, `Wind/` | `Figures/Figure5.png` |
-| Supplement | `Analysis_Scripts/Supplementary/` | `Processed_Data/Supplementary/` | `Figures/Supplementary/` |
+| Figure | Script | Input data |
+|---|---|---|
+| Fig. 2 (rainfall) | `Analysis_Scripts/rainfall_analysis.py` | `Processed_Data/Figure2_Rainfall/` |
+| Fig. 3 (surface processes: Bowen ratio, soil moisture, ET) | `Analysis_Scripts/surface_flux_analysis.py` | `Processed_Data/Figure3_Surface_Processes/` |
+| Fig. 4 (atmospheric diagnostics: wind, moisture flux, streamlines) | `Analysis_Scripts/circulation_analysis.py` | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
+| Fig. 5 (convective diagnostics: CAPE, MCIN, gravity waves) | `Analysis_Scripts/cape_mcin_analysis.py`, `Analysis_Scripts/gravity_wave_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
+| Supplementary figures | as applicable | `Processed_Data/Supplementary_Figures/` |
+
+(Update this table if script-to-figure assignments differ.)
 
 ## Data not included (cite original sources)
 
-- Raw WRF output (`wrfout*`, several TB): available from the corresponding author on request; configuration files here allow re-running.
-- NCEP FNL: NCEP/NCAR, Research Data Archive (cite per their DOI).
+- Raw WRF output (`wrfout*`, several TB): available from the corresponding author on request; the configuration files here allow re-running.
+- NCEP FNL: NCEP/NCAR, Research Data Archive.
 - IMD gridded rainfall: India Meteorological Department.
 - MODIS land cover: NASA LP DAAC.
-- WRF source code: Skamarock et al.; WRF v4.7.1 (https://github.com/wrf-model/WRF).
+- WRF source code: WRF v4.7.1 (https://github.com/wrf-model/WRF).
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Processed data and figures: CC BY 4.0.
+Code: MIT (see `LICENSE`). Processed data: CC BY 4.0.
 
 ## Citation
 
