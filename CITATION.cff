@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it as below."
-title: "Reproducibility package for: Numerical Weather Prediction-Based Modeling of Coupled Vegetation–Topography Effects on Precipitation over the Aravalli Range"
+title: "Reproducibility package for: Rainfall Sensitivity to Aravalli Orographic and Land-Surface Modification"
 type: dataset
 version: v1.0
 date-released: 2026-12-09
