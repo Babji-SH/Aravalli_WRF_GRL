@@ -5,7 +5,7 @@ import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 import geopandas as gpd
 from cartopy.mpl.gridliner import LONGITUDE_FORMATTER, LATITUDE_FORMATTER
-from scipy.stats import ttest_rel  # Use ttest_ind if your supervisor explicitly requested independent
+from scipy.stats import ttest_rel  
 
 # ==========================================================
 # INPUT FILES (Yearwise NetCDF files containing time dimension)
