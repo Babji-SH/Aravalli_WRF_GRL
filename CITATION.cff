@@ -5,9 +5,18 @@ type: dataset
 version: v1.0
 date-released: 2026-12-09
 authors:
-  - family-names: "[Surname]"
-    given-names: "[Given name]"
-    affiliation: "[Institution]"
+  - family-names: "S. H."
+    given-names: "Babji"
+    affiliation: "Indian Institute of Technology Kharagpur, India"
+  - family-names: "Pathak"
+    given-names: "Amey"
+    affiliation: "Indian Institute of Technology Kharagpur, India"
+  - family-names: "Kumar"
+    given-names: "Ranjan"
+    affiliation: "Indian Institute of Technology Kharagpur, India"
+  - family-names: "Murtugudde"
+    given-names: "Raghu"
+    affiliation: "University of Maryland, College Park, USA; Indian Institute of Technology Kanpur, India"
 license: MIT
 repository-code: "https://github.com/Babji-SH/Aravalli_WRF_GRL"
 # After Zenodo archiving, add:
