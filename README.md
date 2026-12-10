@@ -74,18 +74,17 @@ Python 3 with: `xarray`, `numpy`, `matplotlib`, `cartopy`, `wrf-python`, `geopan
 
 ## How to reproduce each figure
 
-Run each script from the repository root; it reads the listed processed data.
+Download the data archive from Zenodo (https://doi.org/10.5281/zenodo.25021778) and extract it into a `data/` folder at the repository root. Put the shapefiles (`aravalli.shp`, `india_st.shp`, `Rivers.shp`) in `shapefiles/`. Then run each script from the repository root; paths inside the scripts are relative.
 
 | Figure | Content | Script | Input data |
 |---|---|---|---|
 | Fig. 1 | Domains, topography, experiments, conceptual framework | (schematic) | none |
 | Fig. 2 | Mean JJAS rainfall, differences, daily rainfall PDFs | `Analysis_Scripts/rainfall_analysis.py`, `Analysis_Scripts/rainfall_pdf.py` | `Processed_Data/Figure2_Rainfall/` |
 | Fig. 3 | Bowen ratio, evapotranspiration, soil moisture differences | `Analysis_Scripts/Bowen_ratio.py` (Bowen ratio) | `Processed_Data/Figure3_Surface_Processes/` |
-| Fig. 4 | 850-hPa circulation, 700-hPa vertical motion, moisture-flux convergence, rainfall | (script to be added) | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
+| Fig. 4 | 850-hPa circulation, 700-hPa vertical motion, moisture-flux convergence, rainfall | not included yet | `Processed_Data/Figure4_Atmospheric_Diagnostics/` |
 | Fig. 5 | MCAPE and MCIN differences | `Analysis_Scripts/cape_analysis.py`, `Analysis_Scripts/cin_analysis.py` | `Processed_Data/Figure5_Convective_Diagnostics/` |
 | Supp. Figs. | Physics evaluation (S1), Bowen ratio for all experiments (S2), year-wise and leave-one-year-out rainfall (S3, S4), percentage differences with significance (S5), gravity-wave diagnostics (S6, S7) | as applicable, incl. `Analysis_Scripts/gravity_wave_analysis.py` | `Processed_Data/Supplementary_Figures/` |
 
-(Update this table if script-to-figure assignments differ.)
 
 ## Data not included (cite original sources)
 
