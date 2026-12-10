@@ -66,7 +66,7 @@ Aravalli_WRF_GRL/
 - `WRF_Configuration/`: WRF/WPS namelists and the definition of the four experiments.
 - `Physics_Sensitivity/`: evaluation statistics (Bias, MAE, RMSE, CC) of the 37 physics combinations (Supplementary Figure S1).
 - `Analysis_Scripts/`: Python scripts that produce the figures from the processed data.
-- `Processed_Data/`: processed NetCDF files used for each figure (raw `wrfout` files are not included).
+- `Processed_Data/`: description of the processed NetCDF files used for each figure. The files themselves are archived on Zenodo (DOI above) because of their size; raw `wrfout` files are not included.
 
 ## Software
 
