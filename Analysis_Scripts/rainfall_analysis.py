@@ -237,17 +237,6 @@ for i, (month, name) in enumerate(zip(months, month_names)):
     rain_new = rain_new[~np.isnan(rain_new)]
     rain_mix = rain_mix[~np.isnan(rain_mix)]
 
-    # upper rainfall limit used for the PDFs (mm/day)
-    if month == 9:
-        lim = 12
-    else:
-        lim = 28
-
-    rain_def = rain_def[(rain_def >= 0) & (rain_def <= lim)]
-    rain_low = rain_low[(rain_low >= 0) & (rain_low <= lim)]
-    rain_new = rain_new[(rain_new >= 0) & (rain_new <= lim)]
-    rain_mix = rain_mix[(rain_mix >= 0) & (rain_mix <= lim)]
-
     # kernel density estimate of each distribution
     kde_def = gaussian_kde(rain_def)
     kde_low = gaussian_kde(rain_low)
