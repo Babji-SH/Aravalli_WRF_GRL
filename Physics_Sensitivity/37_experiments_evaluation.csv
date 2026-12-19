@@ -1,4 +1,4 @@
-Exp_ID,MP,CU,PBL,LSM,Radiation,Notes,Bias,MAE,RMSE,CC
+Exp_ID,MP,CU,PBL,LSM,Radiation,Notes,
 1,WSM6,KF,YSU,Noah,RRTMG,"Baseline run: standard MP, CU, PBL combination",,,,
 2,WSM6,KF,MYJ,Noah,RRTMG,"Test the effect of PBL change (YSU) on rainfall",,,,
 3,WSM6,KF,ACM2,Noah,RRTMG,"Test the effect of PBL change (YSU) on rainfall",,,,
