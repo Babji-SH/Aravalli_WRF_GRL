@@ -5,8 +5,8 @@ type: dataset
 version: v1.0
 date-released: 2026-12-09
 authors:
-  - family-names: "S. H."
-    given-names: "Babji"
+  - family-names: "Babji"
+    given-names: "S. H."
     affiliation: "Indian Institute of Technology Kharagpur, India"
   - family-names: "Pathak"
     given-names: "Amey"
