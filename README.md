@@ -32,7 +32,7 @@ Processed model output (JJAS 2014-2024, all four experiments) used to make the f
 
 Babji, S. H., Pathak, A., Kumar, R., & Murtugudde, R. (2026). *Rainfall Sensitivity to Aravalli Orographic and Land-Surface Modification: WRF configuration, processed data and analysis scripts* (Version v1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25021778
 
-## Input datasets (third-party)
+## Input datasets
 
 | Dataset | Used for | Access |
 |---|---|---|
