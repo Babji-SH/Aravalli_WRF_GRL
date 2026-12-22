@@ -30,7 +30,7 @@ WRF-ARW (v4.7.1) simulations of the June-September monsoon over the Aravalli Ran
 
 Processed model output (JJAS 2014-2024, all four experiments) used to make the figures is archived on Zenodo:
 
-S. H., B., Pathak, A., Kumar, R., & Murtugudde, R. (2026). *Rainfall Sensitivity to Aravalli Orographic and Land-Surface Modification: WRF configuration, processed data and analysis scripts* (Version v1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25021778
+Babji, S. H., Pathak, A., Kumar, R., & Murtugudde, R. (2026). *Rainfall Sensitivity to Aravalli Orographic and Land-Surface Modification: WRF configuration, processed data and analysis scripts* (Version v1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25021778
 
 ## Input datasets (third-party)
 
