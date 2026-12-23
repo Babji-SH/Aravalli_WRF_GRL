@@ -237,12 +237,7 @@ for i, (month, name) in enumerate(zip(months, month_names)):
     rain_new = rain_new[~np.isnan(rain_new)]
     rain_mix = rain_mix[~np.isnan(rain_mix)]
 
-    # upper rainfall limit used for the PDFs (mm/day)
-    if month == 9:
-        lim = 12
-    else:
-        lim = 28
-
+   
     rain_def = rain_def[(rain_def >= 0) & (rain_def <= lim)]
     rain_low = rain_low[(rain_low >= 0) & (rain_low <= lim)]
     rain_new = rain_new[(rain_new >= 0) & (rain_new <= lim)]
